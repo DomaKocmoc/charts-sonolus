@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "rating": 0,
+  "engine": "pjsekai",
+  "useSkin": { "useDefault": true },
+  "useBackground": { "useDefault": true },
+  "useEffect": { "useDefault": true },
+  "useParticle": { "useDefault": true },
+  "title": { "en": "Ma Chart" },
+  "artists": { "en": "Artiste Inconnu" },
+  "author": { "en": "TonNom" },
+  "description": { "en": "" }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "my_charts_collection",
+  "version": 1,
+  "type": "levels",
+  "title": {
+    "en": "Ma Collection de Charts"
+  },
+  "description": {
+    "en": "Charts convertis depuis Project Sekai"
+  },
+  "levels": [
+    {
+      "name": "ma_chart"
+    }
+  ]
+}

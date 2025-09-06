@@ -1,0 +1,8993 @@
+{
+  "version": 1,
+  "engine": "custom",
+  "title": {
+    "en": "Ma Chart"
+  },
+  "artists": {
+    "en": "Inconnu"
+  },
+  "author": {
+    "en": "Moi"
+  },
+  "entities": [
+    {
+      "archetype": "TempoEvent",
+      "data": [
+        {
+          "name": "beat",
+          "value": 0
+        },
+        {
+          "name": "bpm",
+          "value": 165
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 20.375
+        },
+        {
+          "name": "lane",
+          "value": 3.5
+        },
+        {
+          "name": "size",
+          "value": 2.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 20.875
+        },
+        {
+          "name": "attach",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 21.375
+        },
+        {
+          "name": "lane",
+          "value": 4.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 21.875
+        },
+        {
+          "name": "attach",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 22.375
+        },
+        {
+          "name": "lane",
+          "value": 2.5
+        },
+        {
+          "name": "size",
+          "value": 3.5
+        },
+        {
+          "name": "slide",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 46.375
+        },
+        {
+          "name": "lane",
+          "value": 0
+        },
+        {
+          "name": "size",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 46.875
+        },
+        {
+          "name": "lane",
+          "value": 4
+        },
+        {
+          "name": "size",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 47.375
+        },
+        {
+          "name": "lane",
+          "value": 1.5
+        },
+        {
+          "name": "size",
+          "value": 4.5
+        },
+        {
+          "name": "slide",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "beat",
+          "value": 54.875
+        },
+        {
+          "name": "lane",
+          "value": -3
+        },
+        {
+          "name": "size",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "beat",
+          "value": 55.125
+        },
+        {
+          "name": "attach",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "beat",
+          "value": 55.375
+        },
+        {
+          "name": "attach",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "beat",
+          "value": 55.625
+        },
+        {
+          "name": "lane",
+          "value": 3.5
+        },
+        {
+          "name": "size",
+          "value": 2.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "beat",
+          "value": 55.875
+        },
+        {
+          "name": "attach",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "beat",
+          "value": 56.125
+        },
+        {
+          "name": "attach",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "FlickNote",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "beat",
+          "value": 56.375
+        },
+        {
+          "name": "lane",
+          "value": -2
+        },
+        {
+          "name": "size",
+          "value": 3
+        },
+        {
+          "name": "direction",
+          "value": -1
+        },
+        {
+          "name": "slide",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "beat",
+          "value": 172.33333333333334
+        },
+        {
+          "name": "lane",
+          "value": 0
+        },
+        {
+          "name": "size",
+          "value": 6
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 172.5
+        },
+        {
+          "name": "lane",
+          "value": 4.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 173.25
+        },
+        {
+          "name": "lane",
+          "value": 4.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 173.375
+        },
+        {
+          "name": "lane",
+          "value": 2.5
+        },
+        {
+          "name": "size",
+          "value": 3.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "beat",
+          "value": 173.89583333333334
+        },
+        {
+          "name": "lane",
+          "value": 2.5
+        },
+        {
+          "name": "size",
+          "value": 3.5
+        },
+        {
+          "name": "slide",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "beat",
+          "value": 23.375
+        },
+        {
+          "name": "lane",
+          "value": 0
+        },
+        {
+          "name": "size",
+          "value": 6
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "beat",
+          "value": 23.875
+        },
+        {
+          "name": "lane",
+          "value": -4.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "FlickNote",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "beat",
+          "value": 24.375
+        },
+        {
+          "name": "lane",
+          "value": 0
+        },
+        {
+          "name": "size",
+          "value": 6
+        },
+        {
+          "name": "direction",
+          "value": 0
+        },
+        {
+          "name": "slide",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 18.416666666666668
+        },
+        {
+          "name": "lane",
+          "value": -3.5
+        },
+        {
+          "name": "size",
+          "value": 2.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 18.916666666666668
+        },
+        {
+          "name": "attach",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 19.416666666666668
+        },
+        {
+          "name": "lane",
+          "value": -4.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 19.916666666666668
+        },
+        {
+          "name": "attach",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "FlickNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 20.375
+        },
+        {
+          "name": "lane",
+          "value": -2.5
+        },
+        {
+          "name": "size",
+          "value": 3.5
+        },
+        {
+          "name": "direction",
+          "value": 1
+        },
+        {
+          "name": "slide",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 24.375
+        },
+        {
+          "name": "lane",
+          "value": 0
+        },
+        {
+          "name": "size",
+          "value": 6
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 25.375
+        },
+        {
+          "name": "lane",
+          "value": -4
+        },
+        {
+          "name": "size",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 25.875
+        },
+        {
+          "name": "attach",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 26.125
+        },
+        {
+          "name": "attach",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 26.375
+        },
+        {
+          "name": "lane",
+          "value": -2
+        },
+        {
+          "name": "size",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 27.25
+        },
+        {
+          "name": "lane",
+          "value": -4.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 27.625
+        },
+        {
+          "name": "attach",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 27.875
+        },
+        {
+          "name": "attach",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 28.125
+        },
+        {
+          "name": "lane",
+          "value": -2
+        },
+        {
+          "name": "size",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 29.041666666666668
+        },
+        {
+          "name": "lane",
+          "value": -4.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 29.875
+        },
+        {
+          "name": "lane",
+          "value": -2
+        },
+        {
+          "name": "size",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 30.375
+        },
+        {
+          "name": "lane",
+          "value": -2
+        },
+        {
+          "name": "size",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 31.375
+        },
+        {
+          "name": "lane",
+          "value": -4.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 32.375
+        },
+        {
+          "name": "lane",
+          "value": -2
+        },
+        {
+          "name": "size",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 33.375
+        },
+        {
+          "name": "lane",
+          "value": -4.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 33.875
+        },
+        {
+          "name": "attach",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 34.125
+        },
+        {
+          "name": "attach",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "FlickNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 34.375
+        },
+        {
+          "name": "lane",
+          "value": -2.5
+        },
+        {
+          "name": "size",
+          "value": 3.5
+        },
+        {
+          "name": "direction",
+          "value": 1
+        },
+        {
+          "name": "slide",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 8.458333333333334
+        },
+        {
+          "name": "lane",
+          "value": 0
+        },
+        {
+          "name": "size",
+          "value": 6
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 9.479166666666666
+        },
+        {
+          "name": "lane",
+          "value": 4.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 9.916666666666666
+        },
+        {
+          "name": "attach",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 10.166666666666666
+        },
+        {
+          "name": "attach",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 10.416666666666666
+        },
+        {
+          "name": "lane",
+          "value": 2
+        },
+        {
+          "name": "size",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 11.3125
+        },
+        {
+          "name": "lane",
+          "value": 4.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 11.75
+        },
+        {
+          "name": "attach",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 12
+        },
+        {
+          "name": "attach",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 12.25
+        },
+        {
+          "name": "lane",
+          "value": 2
+        },
+        {
+          "name": "size",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 13.125
+        },
+        {
+          "name": "lane",
+          "value": 4.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 13.916666666666666
+        },
+        {
+          "name": "lane",
+          "value": 2
+        },
+        {
+          "name": "size",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 14.375
+        },
+        {
+          "name": "lane",
+          "value": 2
+        },
+        {
+          "name": "size",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 15.416666666666666
+        },
+        {
+          "name": "lane",
+          "value": 4.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 16.458333333333332
+        },
+        {
+          "name": "lane",
+          "value": 2
+        },
+        {
+          "name": "size",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 17.416666666666668
+        },
+        {
+          "name": "lane",
+          "value": 4.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 17.916666666666668
+        },
+        {
+          "name": "attach",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 18.166666666666668
+        },
+        {
+          "name": "attach",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "FlickNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 18.416666666666668
+        },
+        {
+          "name": "lane",
+          "value": 2.5
+        },
+        {
+          "name": "size",
+          "value": 3.5
+        },
+        {
+          "name": "direction",
+          "value": -1
+        },
+        {
+          "name": "slide",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 98.29166666666667
+        },
+        {
+          "name": "lane",
+          "value": -3.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "FlickNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 99.29166666666667
+        },
+        {
+          "name": "lane",
+          "value": -0.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        },
+        {
+          "name": "direction",
+          "value": 0
+        },
+        {
+          "name": "slide",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 42.375
+        },
+        {
+          "name": "lane",
+          "value": -3
+        },
+        {
+          "name": "size",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 42.875
+        },
+        {
+          "name": "lane",
+          "value": 2
+        },
+        {
+          "name": "size",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 43.375
+        },
+        {
+          "name": "lane",
+          "value": -3
+        },
+        {
+          "name": "size",
+          "value": 2
+        },
+        {
+          "name": "slide",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 36.25
+        },
+        {
+          "name": "lane",
+          "value": -3.5
+        },
+        {
+          "name": "size",
+          "value": 2.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 37.25
+        },
+        {
+          "name": "lane",
+          "value": -4.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 38.25
+        },
+        {
+          "name": "lane",
+          "value": -2.5
+        },
+        {
+          "name": "size",
+          "value": 3.5
+        },
+        {
+          "name": "slide",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 92.5
+        },
+        {
+          "name": "lane",
+          "value": 3.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "FlickNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 93.375
+        },
+        {
+          "name": "lane",
+          "value": 0.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        },
+        {
+          "name": "direction",
+          "value": 0
+        },
+        {
+          "name": "slide",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 102.5
+        },
+        {
+          "name": "lane",
+          "value": -3.5
+        },
+        {
+          "name": "size",
+          "value": 2.5
+        }
+      ]
+    },
+    {
+      "archetype": "FlickNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 103.33333333333333
+        },
+        {
+          "name": "lane",
+          "value": -3.5
+        },
+        {
+          "name": "size",
+          "value": 2.5
+        },
+        {
+          "name": "direction",
+          "value": 0
+        },
+        {
+          "name": "slide",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 31.875
+        },
+        {
+          "name": "lane",
+          "value": 4.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 32.125
+        },
+        {
+          "name": "lane",
+          "value": 4.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "FlickNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 32.375
+        },
+        {
+          "name": "lane",
+          "value": 4.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        },
+        {
+          "name": "direction",
+          "value": 0
+        },
+        {
+          "name": "slide",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "beat",
+          "value": 7.375
+        },
+        {
+          "name": "lane",
+          "value": 0
+        },
+        {
+          "name": "size",
+          "value": 6
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 7.916666666666667
+        },
+        {
+          "name": "lane",
+          "value": 0
+        },
+        {
+          "name": "size",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "archetype": "FlickNote",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "beat",
+          "value": 8.458333333333334
+        },
+        {
+          "name": "lane",
+          "value": 0
+        },
+        {
+          "name": "size",
+          "value": 6
+        },
+        {
+          "name": "direction",
+          "value": 0
+        },
+        {
+          "name": "slide",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 15.75
+        },
+        {
+          "name": "lane",
+          "value": -4.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 16.125
+        },
+        {
+          "name": "lane",
+          "value": -4.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "FlickNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 16.458333333333332
+        },
+        {
+          "name": "lane",
+          "value": -4.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        },
+        {
+          "name": "direction",
+          "value": 0
+        },
+        {
+          "name": "slide",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 34.375
+        },
+        {
+          "name": "lane",
+          "value": 3.5
+        },
+        {
+          "name": "size",
+          "value": 2.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 35.333333333333336
+        },
+        {
+          "name": "lane",
+          "value": 4.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "FlickNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 36.25
+        },
+        {
+          "name": "lane",
+          "value": 2.5
+        },
+        {
+          "name": "size",
+          "value": 3.5
+        },
+        {
+          "name": "direction",
+          "value": -1
+        },
+        {
+          "name": "slide",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 100.5
+        },
+        {
+          "name": "lane",
+          "value": 3
+        },
+        {
+          "name": "size",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "archetype": "FlickNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 101.41666666666667
+        },
+        {
+          "name": "lane",
+          "value": 3
+        },
+        {
+          "name": "size",
+          "value": 2
+        },
+        {
+          "name": "direction",
+          "value": 0
+        },
+        {
+          "name": "slide",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 46.375
+        },
+        {
+          "name": "lane",
+          "value": 0
+        },
+        {
+          "name": "size",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 46.875
+        },
+        {
+          "name": "lane",
+          "value": -4
+        },
+        {
+          "name": "size",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 47.375
+        },
+        {
+          "name": "lane",
+          "value": -1.5
+        },
+        {
+          "name": "size",
+          "value": 4.5
+        },
+        {
+          "name": "slide",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "beat",
+          "value": 39.25
+        },
+        {
+          "name": "lane",
+          "value": 0
+        },
+        {
+          "name": "size",
+          "value": 6
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "beat",
+          "value": 39.833333333333336
+        },
+        {
+          "name": "lane",
+          "value": 4.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "FlickNote",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "beat",
+          "value": 40.375
+        },
+        {
+          "name": "lane",
+          "value": 0
+        },
+        {
+          "name": "size",
+          "value": 6
+        },
+        {
+          "name": "direction",
+          "value": 0
+        },
+        {
+          "name": "slide",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "beat",
+          "value": 116.33333333333333
+        },
+        {
+          "name": "lane",
+          "value": 0
+        },
+        {
+          "name": "size",
+          "value": 6
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 116.5
+        },
+        {
+          "name": "lane",
+          "value": 2
+        },
+        {
+          "name": "size",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 116.66666666666667
+        },
+        {
+          "name": "lane",
+          "value": 0.5
+        },
+        {
+          "name": "size",
+          "value": 5.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 116.83333333333333
+        },
+        {
+          "name": "lane",
+          "value": 3
+        },
+        {
+          "name": "size",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 117
+        },
+        {
+          "name": "lane",
+          "value": 1.5
+        },
+        {
+          "name": "size",
+          "value": 4.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 117.12083333333334
+        },
+        {
+          "name": "lane",
+          "value": 4
+        },
+        {
+          "name": "size",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 117.25
+        },
+        {
+          "name": "lane",
+          "value": 2
+        },
+        {
+          "name": "size",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 117.33333333333333
+        },
+        {
+          "name": "lane",
+          "value": 5
+        },
+        {
+          "name": "size",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 117.4375
+        },
+        {
+          "name": "lane",
+          "value": 3.5
+        },
+        {
+          "name": "size",
+          "value": 2.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 117.5
+        },
+        {
+          "name": "lane",
+          "value": 4.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 117.5625
+        },
+        {
+          "name": "lane",
+          "value": 1.5
+        },
+        {
+          "name": "size",
+          "value": 4.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 117.625
+        },
+        {
+          "name": "lane",
+          "value": 4
+        },
+        {
+          "name": "size",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 117.6875
+        },
+        {
+          "name": "lane",
+          "value": 2.5
+        },
+        {
+          "name": "size",
+          "value": 3.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 117.75
+        },
+        {
+          "name": "lane",
+          "value": 4
+        },
+        {
+          "name": "size",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 117.8125
+        },
+        {
+          "name": "lane",
+          "value": 0.5
+        },
+        {
+          "name": "size",
+          "value": 5.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 117.875
+        },
+        {
+          "name": "lane",
+          "value": 3.5
+        },
+        {
+          "name": "size",
+          "value": 2.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 117.9375
+        },
+        {
+          "name": "lane",
+          "value": 1.5
+        },
+        {
+          "name": "size",
+          "value": 4.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 118
+        },
+        {
+          "name": "lane",
+          "value": 3
+        },
+        {
+          "name": "size",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 118.0625
+        },
+        {
+          "name": "lane",
+          "value": 0
+        },
+        {
+          "name": "size",
+          "value": 6
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 118.125
+        },
+        {
+          "name": "lane",
+          "value": 2.5
+        },
+        {
+          "name": "size",
+          "value": 3.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 118.1875
+        },
+        {
+          "name": "lane",
+          "value": 0.5
+        },
+        {
+          "name": "size",
+          "value": 5.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 118.25
+        },
+        {
+          "name": "lane",
+          "value": 1.5
+        },
+        {
+          "name": "size",
+          "value": 4.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 118.3125
+        },
+        {
+          "name": "lane",
+          "value": 0
+        },
+        {
+          "name": "size",
+          "value": 6
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 118.375
+        },
+        {
+          "name": "lane",
+          "value": 1
+        },
+        {
+          "name": "size",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "archetype": "FlickNote",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "beat",
+          "value": 118.41666666666667
+        },
+        {
+          "name": "lane",
+          "value": 0
+        },
+        {
+          "name": "size",
+          "value": 6
+        },
+        {
+          "name": "direction",
+          "value": -1
+        },
+        {
+          "name": "slide",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 44.375
+        },
+        {
+          "name": "lane",
+          "value": 3
+        },
+        {
+          "name": "size",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 44.875
+        },
+        {
+          "name": "lane",
+          "value": -2
+        },
+        {
+          "name": "size",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 45.375
+        },
+        {
+          "name": "lane",
+          "value": 3
+        },
+        {
+          "name": "size",
+          "value": 2
+        },
+        {
+          "name": "slide",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 61.375
+        },
+        {
+          "name": "lane",
+          "value": -4
+        },
+        {
+          "name": "size",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 61.875
+        },
+        {
+          "name": "lane",
+          "value": 0
+        },
+        {
+          "name": "size",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 62.375
+        },
+        {
+          "name": "lane",
+          "value": 0
+        },
+        {
+          "name": "size",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 62.875
+        },
+        {
+          "name": "lane",
+          "value": -2
+        },
+        {
+          "name": "size",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 63.375
+        },
+        {
+          "name": "lane",
+          "value": -2
+        },
+        {
+          "name": "size",
+          "value": 2
+        },
+        {
+          "name": "slide",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 94.375
+        },
+        {
+          "name": "lane",
+          "value": -3.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "FlickNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 95.375
+        },
+        {
+          "name": "lane",
+          "value": -0.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        },
+        {
+          "name": "direction",
+          "value": 0
+        },
+        {
+          "name": "slide",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 132.33333333333334
+        },
+        {
+          "name": "lane",
+          "value": -3
+        },
+        {
+          "name": "size",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 132.41666666666666
+        },
+        {
+          "name": "lane",
+          "value": -4.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 133
+        },
+        {
+          "name": "lane",
+          "value": -4.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 133.33333333333334
+        },
+        {
+          "name": "lane",
+          "value": -1.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "FlickNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 134.41666666666666
+        },
+        {
+          "name": "lane",
+          "value": -1.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        },
+        {
+          "name": "direction",
+          "value": 0
+        },
+        {
+          "name": "slide",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 96.41666666666667
+        },
+        {
+          "name": "lane",
+          "value": 3.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "FlickNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 97.29166666666667
+        },
+        {
+          "name": "lane",
+          "value": 0.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        },
+        {
+          "name": "direction",
+          "value": 0
+        },
+        {
+          "name": "slide",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 164.33333333333334
+        },
+        {
+          "name": "lane",
+          "value": 3
+        },
+        {
+          "name": "size",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 164.41666666666666
+        },
+        {
+          "name": "lane",
+          "value": 4.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 165
+        },
+        {
+          "name": "lane",
+          "value": 4.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 165.33333333333334
+        },
+        {
+          "name": "lane",
+          "value": 1.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "FlickNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 166.41666666666666
+        },
+        {
+          "name": "lane",
+          "value": 1.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        },
+        {
+          "name": "direction",
+          "value": 0
+        },
+        {
+          "name": "slide",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 108.41666666666667
+        },
+        {
+          "name": "lane",
+          "value": 0
+        },
+        {
+          "name": "size",
+          "value": 6
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 108.41666666666667
+        },
+        {
+          "name": "lane",
+          "value": 0
+        },
+        {
+          "name": "size",
+          "value": 6
+        },
+        {
+          "name": "slide",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 153.25
+        },
+        {
+          "name": "lane",
+          "value": -0.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 153.66666666666666
+        },
+        {
+          "name": "lane",
+          "value": -0.5
+        },
+        {
+          "name": "size",
+          "value": 2.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 154
+        },
+        {
+          "name": "lane",
+          "value": 4
+        },
+        {
+          "name": "size",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 154.41666666666666
+        },
+        {
+          "name": "lane",
+          "value": 4
+        },
+        {
+          "name": "size",
+          "value": 2
+        },
+        {
+          "name": "slide",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 136.41666666666666
+        },
+        {
+          "name": "lane",
+          "value": 1
+        },
+        {
+          "name": "size",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 136.58333333333334
+        },
+        {
+          "name": "lane",
+          "value": 4
+        },
+        {
+          "name": "size",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 136.83333333333334
+        },
+        {
+          "name": "lane",
+          "value": 4
+        },
+        {
+          "name": "size",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 137.08333333333334
+        },
+        {
+          "name": "lane",
+          "value": 4
+        },
+        {
+          "name": "size",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 137.33333333333334
+        },
+        {
+          "name": "lane",
+          "value": 1.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 137.58333333333334
+        },
+        {
+          "name": "lane",
+          "value": 1.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 138.41666666666666
+        },
+        {
+          "name": "lane",
+          "value": 1.5
+        },
+        {
+          "name": "size",
+          "value": 2.5
+        },
+        {
+          "name": "slide",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "beat",
+          "value": 156.375
+        },
+        {
+          "name": "lane",
+          "value": -1.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "beat",
+          "value": 156.5
+        },
+        {
+          "name": "lane",
+          "value": -4.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "beat",
+          "value": 157.125
+        },
+        {
+          "name": "lane",
+          "value": -4.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "beat",
+          "value": 157.375
+        },
+        {
+          "name": "lane",
+          "value": -1.5
+        },
+        {
+          "name": "size",
+          "value": 4.5
+        },
+        {
+          "name": "slide",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "beat",
+          "value": 115.375
+        },
+        {
+          "name": "lane",
+          "value": -2.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 115.91666666666667
+        },
+        {
+          "name": "lane",
+          "value": 3.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "FlickNote",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "beat",
+          "value": 116.33333333333333
+        },
+        {
+          "name": "lane",
+          "value": -3
+        },
+        {
+          "name": "size",
+          "value": 3
+        },
+        {
+          "name": "direction",
+          "value": 1
+        },
+        {
+          "name": "slide",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 121.25
+        },
+        {
+          "name": "lane",
+          "value": 0.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 121.66666666666667
+        },
+        {
+          "name": "lane",
+          "value": 0.5
+        },
+        {
+          "name": "size",
+          "value": 2.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 122
+        },
+        {
+          "name": "lane",
+          "value": -4
+        },
+        {
+          "name": "size",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 122.41666666666667
+        },
+        {
+          "name": "lane",
+          "value": -4
+        },
+        {
+          "name": "size",
+          "value": 2
+        },
+        {
+          "name": "slide",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "beat",
+          "value": 124.375
+        },
+        {
+          "name": "lane",
+          "value": 1.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "beat",
+          "value": 124.5
+        },
+        {
+          "name": "lane",
+          "value": 4.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "beat",
+          "value": 125.125
+        },
+        {
+          "name": "lane",
+          "value": 4.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "beat",
+          "value": 125.375
+        },
+        {
+          "name": "lane",
+          "value": 1.5
+        },
+        {
+          "name": "size",
+          "value": 4.5
+        },
+        {
+          "name": "slide",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 128.58333333333334
+        },
+        {
+          "name": "lane",
+          "value": 0
+        },
+        {
+          "name": "size",
+          "value": 6
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 128.75
+        },
+        {
+          "name": "lane",
+          "value": 0
+        },
+        {
+          "name": "size",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 128.875
+        },
+        {
+          "name": "lane",
+          "value": 0
+        },
+        {
+          "name": "size",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "archetype": "FlickNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 129.16666666666666
+        },
+        {
+          "name": "lane",
+          "value": 0
+        },
+        {
+          "name": "size",
+          "value": 2
+        },
+        {
+          "name": "direction",
+          "value": 0
+        },
+        {
+          "name": "slide",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "beat",
+          "value": 129.66666666666666
+        },
+        {
+          "name": "lane",
+          "value": 0
+        },
+        {
+          "name": "size",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "beat",
+          "value": 130.16666666666666
+        },
+        {
+          "name": "lane",
+          "value": 0
+        },
+        {
+          "name": "size",
+          "value": 2
+        },
+        {
+          "name": "slide",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 132.33333333333334
+        },
+        {
+          "name": "lane",
+          "value": 3
+        },
+        {
+          "name": "size",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 132.41666666666666
+        },
+        {
+          "name": "lane",
+          "value": 4.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 133
+        },
+        {
+          "name": "lane",
+          "value": 4.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 133.33333333333334
+        },
+        {
+          "name": "lane",
+          "value": 1.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "FlickNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 134.41666666666666
+        },
+        {
+          "name": "lane",
+          "value": 1.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        },
+        {
+          "name": "direction",
+          "value": 0
+        },
+        {
+          "name": "slide",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "beat",
+          "value": 148.33333333333334
+        },
+        {
+          "name": "lane",
+          "value": 0
+        },
+        {
+          "name": "size",
+          "value": 6
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 148.5
+        },
+        {
+          "name": "lane",
+          "value": -2
+        },
+        {
+          "name": "size",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 148.66666666666666
+        },
+        {
+          "name": "lane",
+          "value": -0.5
+        },
+        {
+          "name": "size",
+          "value": 5.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 148.83333333333334
+        },
+        {
+          "name": "lane",
+          "value": -3
+        },
+        {
+          "name": "size",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 149
+        },
+        {
+          "name": "lane",
+          "value": -1.5
+        },
+        {
+          "name": "size",
+          "value": 4.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 149.12083333333334
+        },
+        {
+          "name": "lane",
+          "value": -4
+        },
+        {
+          "name": "size",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 149.25
+        },
+        {
+          "name": "lane",
+          "value": -2
+        },
+        {
+          "name": "size",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 149.33333333333334
+        },
+        {
+          "name": "lane",
+          "value": -5
+        },
+        {
+          "name": "size",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 149.4375
+        },
+        {
+          "name": "lane",
+          "value": -3.5
+        },
+        {
+          "name": "size",
+          "value": 2.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 149.5
+        },
+        {
+          "name": "lane",
+          "value": -4.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 149.5625
+        },
+        {
+          "name": "lane",
+          "value": -1.5
+        },
+        {
+          "name": "size",
+          "value": 4.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 149.625
+        },
+        {
+          "name": "lane",
+          "value": -4
+        },
+        {
+          "name": "size",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 149.6875
+        },
+        {
+          "name": "lane",
+          "value": -2.5
+        },
+        {
+          "name": "size",
+          "value": 3.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 149.75
+        },
+        {
+          "name": "lane",
+          "value": -4
+        },
+        {
+          "name": "size",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 149.8125
+        },
+        {
+          "name": "lane",
+          "value": -0.5
+        },
+        {
+          "name": "size",
+          "value": 5.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 149.875
+        },
+        {
+          "name": "lane",
+          "value": -3.5
+        },
+        {
+          "name": "size",
+          "value": 2.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 149.9375
+        },
+        {
+          "name": "lane",
+          "value": -1.5
+        },
+        {
+          "name": "size",
+          "value": 4.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 150
+        },
+        {
+          "name": "lane",
+          "value": -3
+        },
+        {
+          "name": "size",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 150.0625
+        },
+        {
+          "name": "lane",
+          "value": 0
+        },
+        {
+          "name": "size",
+          "value": 6
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 150.125
+        },
+        {
+          "name": "lane",
+          "value": -2.5
+        },
+        {
+          "name": "size",
+          "value": 3.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 150.1875
+        },
+        {
+          "name": "lane",
+          "value": -0.5
+        },
+        {
+          "name": "size",
+          "value": 5.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 150.25
+        },
+        {
+          "name": "lane",
+          "value": -1.5
+        },
+        {
+          "name": "size",
+          "value": 4.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 150.3125
+        },
+        {
+          "name": "lane",
+          "value": 0
+        },
+        {
+          "name": "size",
+          "value": 6
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 150.375
+        },
+        {
+          "name": "lane",
+          "value": -1
+        },
+        {
+          "name": "size",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "archetype": "FlickNote",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "beat",
+          "value": 150.41666666666666
+        },
+        {
+          "name": "lane",
+          "value": 0
+        },
+        {
+          "name": "size",
+          "value": 6
+        },
+        {
+          "name": "direction",
+          "value": 1
+        },
+        {
+          "name": "slide",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 138.41666666666666
+        },
+        {
+          "name": "lane",
+          "value": 1.5
+        },
+        {
+          "name": "size",
+          "value": 2.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 139.08333333333334
+        },
+        {
+          "name": "lane",
+          "value": 1.5
+        },
+        {
+          "name": "size",
+          "value": 3.5
+        },
+        {
+          "name": "slide",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "beat",
+          "value": 140.33333333333334
+        },
+        {
+          "name": "lane",
+          "value": 0
+        },
+        {
+          "name": "size",
+          "value": 6
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 140.5
+        },
+        {
+          "name": "lane",
+          "value": -4.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 141.25
+        },
+        {
+          "name": "lane",
+          "value": -4.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 141.375
+        },
+        {
+          "name": "lane",
+          "value": -2.5
+        },
+        {
+          "name": "size",
+          "value": 3.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "beat",
+          "value": 141.89583333333334
+        },
+        {
+          "name": "lane",
+          "value": -2.5
+        },
+        {
+          "name": "size",
+          "value": 3.5
+        },
+        {
+          "name": "slide",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 141.375
+        },
+        {
+          "name": "lane",
+          "value": 4.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 142.41666666666666
+        },
+        {
+          "name": "lane",
+          "value": 4.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        },
+        {
+          "name": "slide",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 164.33333333333334
+        },
+        {
+          "name": "lane",
+          "value": -3
+        },
+        {
+          "name": "size",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 164.41666666666666
+        },
+        {
+          "name": "lane",
+          "value": -4.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 165
+        },
+        {
+          "name": "lane",
+          "value": -4.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 165.33333333333334
+        },
+        {
+          "name": "lane",
+          "value": -1.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "FlickNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 166.41666666666666
+        },
+        {
+          "name": "lane",
+          "value": -1.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        },
+        {
+          "name": "direction",
+          "value": 0
+        },
+        {
+          "name": "slide",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 168.41666666666666
+        },
+        {
+          "name": "lane",
+          "value": -1
+        },
+        {
+          "name": "size",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 168.58333333333334
+        },
+        {
+          "name": "lane",
+          "value": -4
+        },
+        {
+          "name": "size",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 168.83333333333334
+        },
+        {
+          "name": "lane",
+          "value": -4
+        },
+        {
+          "name": "size",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 169.08333333333334
+        },
+        {
+          "name": "lane",
+          "value": -4
+        },
+        {
+          "name": "size",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 169.33333333333334
+        },
+        {
+          "name": "lane",
+          "value": -1.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 169.58333333333334
+        },
+        {
+          "name": "lane",
+          "value": -1.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 170.41666666666666
+        },
+        {
+          "name": "lane",
+          "value": -1.5
+        },
+        {
+          "name": "size",
+          "value": 2.5
+        },
+        {
+          "name": "slide",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "beat",
+          "value": 161.66666666666666
+        },
+        {
+          "name": "lane",
+          "value": 0
+        },
+        {
+          "name": "size",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "beat",
+          "value": 162.16666666666666
+        },
+        {
+          "name": "lane",
+          "value": 0
+        },
+        {
+          "name": "size",
+          "value": 2
+        },
+        {
+          "name": "slide",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "critical",
+          "value": 1
+        },
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 173.375
+        },
+        {
+          "name": "lane",
+          "value": -4.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 174.41666666666666
+        },
+        {
+          "name": "lane",
+          "value": -4.5
+        },
+        {
+          "name": "size",
+          "value": 1.5
+        },
+        {
+          "name": "slide",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 170.41666666666666
+        },
+        {
+          "name": "lane",
+          "value": -1.5
+        },
+        {
+          "name": "size",
+          "value": 2.5
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 171.08333333333334
+        },
+        {
+          "name": "lane",
+          "value": -1.5
+        },
+        {
+          "name": "size",
+          "value": 3.5
+        },
+        {
+          "name": "slide",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 160.58333333333334
+        },
+        {
+          "name": "lane",
+          "value": 0
+        },
+        {
+          "name": "size",
+          "value": 6
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 160.75
+        },
+        {
+          "name": "lane",
+          "value": 0
+        },
+        {
+          "name": "size",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 160.875
+        },
+        {
+          "name": "lane",
+          "value": 0
+        },
+        {
+          "name": "size",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "archetype": "FlickNote",
+      "data": [
+        {
+          "name": "beat",
+          "value": 161.16666666666666
+        },
+        {
+          "name": "lane",
+          "value": 0
+        },
+        {
+          "name": "size",
+          "value": 2
+        },
+        {
+          "name": "direction",
+          "value": 0
+        },
+        {
+          "name": "slide",
+          "value": null
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "archetype": "SlideConnector",
+      "data": [
+        {
+          "name": "start",
+          "value": null
+        },
+        {
+          "name": "end",
+          "value": null
+        },
+        {
+          "name": "head",
+          "value": null
+        },
+        {
+          "name": "tail",
+          "value": null
+        },
+        {
+          "name": "ease",
+          "value": 0
+        }
+      ]
+    }
+  ]
+}
